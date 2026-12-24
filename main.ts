@@ -1,8 +1,9 @@
 // The Cat Clearly Did Not Knock Over That Mug
-// Writes one square picture: a grey tabby sitting calmly beside a knocked
-// over red coffee mug, one clean paw raised with coffee dabbed only on the
-// pads, eyes wide with total innocence. The picture is embedded beside
-// this program as entry.png and copied byte for byte to the output
+// Writes one square picture: a grey tabby beside a knocked over coffee
+// mug, both front paws raised in startled surrender, coffee dabbed only on
+// one set of pads with a drip falling, eyes wide and mouth open in shock.
+// The picture is embedded beside this program as entry.png and copied
+// byte for byte to the output
 // directory.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, isAbsolute, join } from "node:path";

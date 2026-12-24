@@ -1,9 +1,9 @@
 # Not My Paw
 
-A grey tabby sits calmly beside a knocked over red coffee mug, one clean
-paw raised in solemn denial, eyes wide with total innocence. Only the paw
-pads are dabbed with coffee, one drip is falling, and the cat clearly did
-not do it.
+A grey tabby sits beside a knocked over coffee mug, both front paws raised
+in startled surrender, eyes wide and mouth open in shock. Only one set of
+paw pads is dabbed with coffee, one drip is falling, and the cat clearly
+did not do it.
 
 Entry for the make.fun bounty
 [The Cat Clearly Did Not Knock Over That Mug](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d).
